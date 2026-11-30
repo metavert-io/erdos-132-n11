@@ -1,5 +1,7 @@
 # Erdős Problem #132 for eleven points
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24697475.svg)](https://doi.org/10.5281/zenodo.24697475)
+
 **Claim.** Every set of 11 points in the plane has at least two distinct distances that each occur
 at least once and at most 11 times.
 
@@ -130,4 +132,5 @@ Code and data are under the MIT License, © 2026 Metavert LLC (`LICENSE`). The n
 ## Citation
 
 Jon Radoff, *Two rare distances among eleven points in the plane: Erdős Problem #132 for n = 11*,
-2026. Code and data: DOI `10.5281/zenodo.XXXXXXX` (placeholder).
+v1.0.0 (2026), Zenodo, doi:[10.5281/zenodo.24697475](https://doi.org/10.5281/zenodo.24697475) (all versions:
+[10.5281/zenodo.24697474](https://doi.org/10.5281/zenodo.24697474)). See also `CITATION.cff`.
