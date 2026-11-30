@@ -1,0 +1,1 @@
+level 7: input 37, two-circle 0, P0 (minors) 0, P1 (saturation) 1, survivors 36; survivor dimensions {0: 36}; coverage complete: True

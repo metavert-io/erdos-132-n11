@@ -1,0 +1,23 @@
+Branch A (Sage re-check): 2-point extensions of the 9-point 4-distance types keeping <= 5 distances
+  base T1                     |S|=9  #dist=4  mult(decr)=(4, 7, 9, 16)  d2(decr)=['7', '4', '3', '1']
+    T1: candidates=5 (no-new-value 0), irrational survivors=0, stats={'circle_pairs': 576, 'real_pts': 668, 'irr_pts': 334, 'tangent': 39, 'circum': 77}, 2-ext=6  [Xs]
+      ext ['-zeta12^2+2', '2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2-2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2-2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+  base T2                     |S|=9  #dist=4  mult(decr)=(6, 6, 9, 15)  d2(decr)=['7', '4', '3', '1']
+    T2: candidates=3 (no-new-value 0), irrational survivors=0, stats={'circle_pairs': 576, 'real_pts': 678, 'irr_pts': 330, 'tangent': 36, 'circum': 78}, 2-ext=3  [Xs]
+      ext ['-1', '-zeta12^2+2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+  base C                      |S|=9  #dist=4  mult(decr)=(6, 6, 18, 6)  d2(decr)=['-12*zeta12^3+24*zeta12+21', '-6*zeta12^3+12*zeta12+12', '-3*zeta12^3+6*zeta12+6', '3']
+    C: candidates=0 (no-new-value 0), irrational survivors=0, stats={'circle_pairs': 576, 'real_pts': 684, 'irr_pts': 204, 'tangent': 36, 'circum': 81}, 2-ext=0  [Xs]
+  base R9                     |S|=9  #dist=4  mult(decr)=(9, 9, 9, 9)  d2(decr)=['-zeta36^10+zeta36^4+zeta36^2+2', '3', 'zeta36^10-zeta36^8+2', 'zeta36^8-zeta36^4-zeta36^2+2']
+    R9: candidates=1 (no-new-value 0), irrational survivors=0, stats={'circle_pairs': 576, 'real_pts': 558, 'irr_pts': 378, 'tangent': 54, 'circum': 84}, 2-ext=0  [Xs]
+SUMMARY A:
+  T1: 6 extension pairs; by (class, mult incr, counterexample): {('W1', (21, 13, 10, 9, 2), False): 6}
+  T2: 3 extension pairs; by (class, mult incr, counterexample): {('W1', (21, 13, 10, 9, 2), False): 3}
+  C: 0 extension pairs; by (class, mult incr, counterexample): {}
+  R9: 0 extension pairs; by (class, mult incr, counterexample): {}

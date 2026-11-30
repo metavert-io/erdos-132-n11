@@ -1,0 +1,1 @@
+part 1 {'total': 27342, 'pruned': 27058, 'kept': 284, 'mismatch': 0} time X

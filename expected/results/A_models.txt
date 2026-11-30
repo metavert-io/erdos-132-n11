@@ -1,0 +1,9 @@
+9-point model T1: 4 distances, multiplicities (increasing) (16, 9, 7, 4)
+9-point model T2: 4 distances, multiplicities (increasing) (15, 9, 6, 6)
+9-point model C: 4 distances, multiplicities (increasing) (6, 18, 6, 6)
+9-point model R9: 4 distances, multiplicities (increasing) (9, 9, 9, 9)
+the four 9-point models are pairwise non-similar: they represent the four Erdos-Fishburn classes
+Sq4 multiplicities (increasing) (12, 2, 12, 2); R8 (8, 8, 8, 4); R7+ (7, 7, 7, 7)
+distinct vectors among R8, R7+ and the 36 deletions: [(3, 14, 5, 6), (5, 14, 4, 5), (6, 14, 5, 3), (7, 7, 7, 7), (8, 8, 8, 4), (10, 7, 5, 6), (10, 7, 7, 4), (11, 7, 6, 4), (12, 7, 4, 5), (12, 7, 5, 4), (13, 7, 5, 3), (13, 7, 6, 2), (14, 7, 5, 2)]
+Sq4 is similar to none of R8, R7+ or the 36 deletions, so it is Shinohara's Fig. 1(e) class
+MODELS OK

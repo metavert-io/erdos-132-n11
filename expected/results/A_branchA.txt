@@ -1,0 +1,33 @@
+[T1] field Q(zeta_6); |S| = 9; squared-distance profile (increasing): 1.000000:16, 3.000000:9, 4.000000:7, 7.000000:4
+[T1] largest collinear subset of S: 3 (need <= 6 for case (ii))
+[T1] 77 non-collinear triples, 4928 linear solves, 57 distinct raw candidates
+[T1] candidates with at most one new distance to S: 5 (0 with none)
+[T1] pairs {x,y} giving an 11-point set with <= 5 distances: 6
+[T1] multiplicity vectors (increasing distance) of the sets found: (21, 13, 10, 9, 2) x6
+[T1] counterexamples (fewer than two distances with multiplicity <= 11): 0
+[T1] time X
+[T2] field Q(zeta_6); |S| = 9; squared-distance profile (increasing): 1.000000:15, 3.000000:9, 4.000000:6, 7.000000:6
+[T2] largest collinear subset of S: 3 (need <= 6 for case (ii))
+[T2] 78 non-collinear triples, 4992 linear solves, 73 distinct raw candidates
+[T2] candidates with at most one new distance to S: 3 (0 with none)
+[T2] pairs {x,y} giving an 11-point set with <= 5 distances: 3
+[T2] multiplicity vectors (increasing distance) of the sets found: (21, 13, 10, 9, 2) x3
+[T2] counterexamples (fewer than two distances with multiplicity <= 11): 0
+[T2] time X
+[C] field Q(zeta_12); |S| = 9; squared-distance profile (increasing): 3.000000:6, 11.196152:18, 22.392305:6, 41.784610:6
+[C] largest collinear subset of S: 3 (need <= 6 for case (ii))
+[C] 81 non-collinear triples, 5184 linear solves, 82 distinct raw candidates
+[C] candidates with at most one new distance to S: 0 (0 with none)
+[C] pairs {x,y} giving an 11-point set with <= 5 distances: 0
+[C] multiplicity vectors (increasing distance) of the sets found: 
+[C] counterexamples (fewer than two distances with multiplicity <= 11): 0
+[C] time X
+[R9] field Q(zeta_9); |S| = 9; squared-distance profile (increasing): 0.467911:9, 1.652704:9, 3.000000:9, 3.879385:9
+[R9] largest collinear subset of S: 2 (need <= 6 for case (ii))
+[R9] 84 non-collinear triples, 5376 linear solves, 37 distinct raw candidates
+[R9] candidates with at most one new distance to S: 1 (0 with none)
+[R9] pairs {x,y} giving an 11-point set with <= 5 distances: 0
+[R9] multiplicity vectors (increasing distance) of the sets found: 
+[R9] counterexamples (fewer than two distances with multiplicity <= 11): 0
+[R9] time X
+TOTAL counterexamples in Branch A: 0

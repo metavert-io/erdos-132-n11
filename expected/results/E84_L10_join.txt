@@ -1,0 +1,1 @@
+level 10 join: 4 survivors of level 9 (level-6 survivors: 111), 262144 vectors each; 0 pass the 6-point test, 0 pass the 9-point deletion test; 0 orbits; time X

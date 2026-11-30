@@ -1,0 +1,41 @@
+[R8] Q(zeta_8) mult(incr) (8, 8, 8, 4) lambda=2 solves=3584 raw=41 good=1 pairs=0 11-sets=0
+[R7+] Q(zeta_7) mult(incr) (7, 7, 7, 7) lambda=2 solves=3584 raw=29 good=0 pairs=0 11-sets=0
+[Sq4] Q(zeta_12) mult(incr) (12, 2, 12, 2) lambda=2 solves=3584 raw=49 good=0 pairs=0 11-sets=0
+[T1-0] Q(zeta_6) mult(incr) (10, 7, 7, 4) lambda=3 solves=3328 raw=55 good=6 pairs=11 11-sets=8  (21, 13, 10, 9, 2) W1 x6; (18, 12, 10, 12, 3) W3 x2
+[T1-1] Q(zeta_6) mult(incr) (12, 7, 5, 4) lambda=3 solves=3328 raw=54 good=7 pairs=11 11-sets=8  (21, 13, 10, 9, 2) W1 x6; (20, 12, 10, 10, 3) W2 x1; (18, 12, 10, 12, 3) W3 x1
+[T1-2] Q(zeta_6) mult(incr) (11, 7, 6, 4) lambda=3 solves=3328 raw=49 good=7 pairs=11 11-sets=8  (21, 13, 10, 9, 2) W1 x6; (18, 12, 10, 12, 3) W3 x2
+[T1-3] Q(zeta_6) mult(incr) (12, 7, 5, 4) lambda=3 solves=3328 raw=54 good=7 pairs=11 11-sets=8  (21, 13, 10, 9, 2) W1 x6; (20, 12, 10, 10, 3) W2 x1; (18, 12, 10, 12, 3) W3 x1
+[T1-4] Q(zeta_6) mult(incr) (13, 7, 5, 3) lambda=3 solves=3264 raw=53 good=6 pairs=11 11-sets=8  (21, 13, 10, 9, 2) W1 x7; (20, 12, 10, 10, 3) W2 x1
+[T1-5] Q(zeta_6) mult(incr) (13, 7, 6, 2) lambda=3 solves=3200 raw=45 good=6 pairs=11 11-sets=8  (21, 13, 10, 9, 2) W1 x8
+[T1-6] Q(zeta_6) mult(incr) (13, 7, 5, 3) lambda=3 solves=3264 raw=53 good=6 pairs=11 11-sets=8  (21, 13, 10, 9, 2) W1 x7; (20, 12, 10, 10, 3) W2 x1
+[T1-7] Q(zeta_6) mult(incr) (14, 7, 5, 2) lambda=3 solves=3264 raw=50 good=9 pairs=17 11-sets=12  (21, 13, 10, 9, 2) W1 x10; (20, 12, 10, 10, 3) W2 x2
+[T1-8] Q(zeta_6) mult(incr) (14, 7, 5, 2) lambda=3 solves=3264 raw=50 good=9 pairs=17 11-sets=12  (21, 13, 10, 9, 2) W1 x10; (20, 12, 10, 10, 3) W2 x2
+[T2-0] Q(zeta_6) mult(incr) (10, 7, 5, 6) lambda=3 solves=3392 raw=66 good=4 pairs=6 11-sets=4  (21, 13, 10, 9, 2) W1 x3; (18, 12, 10, 12, 3) W3 x1
+[T2-1] Q(zeta_6) mult(incr) (10, 7, 5, 6) lambda=3 solves=3392 raw=66 good=4 pairs=6 11-sets=4  (21, 13, 10, 9, 2) W1 x3; (18, 12, 10, 12, 3) W3 x1
+[T2-2] Q(zeta_6) mult(incr) (10, 7, 5, 6) lambda=3 solves=3392 raw=66 good=4 pairs=6 11-sets=4  (21, 13, 10, 9, 2) W1 x3; (18, 12, 10, 12, 3) W3 x1
+[T2-3] Q(zeta_6) mult(incr) (12, 7, 4, 5) lambda=3 solves=3328 raw=64 good=6 pairs=6 11-sets=4  (21, 13, 10, 9, 2) W1 x3; (20, 12, 10, 10, 3) W2 x1
+[T2-4] Q(zeta_6) mult(incr) (13, 7, 5, 3) lambda=3 solves=3264 raw=53 good=6 pairs=11 11-sets=8  (21, 13, 10, 9, 2) W1 x7; (20, 12, 10, 10, 3) W2 x1
+[T2-5] Q(zeta_6) mult(incr) (12, 7, 4, 5) lambda=3 solves=3328 raw=64 good=6 pairs=6 11-sets=4  (21, 13, 10, 9, 2) W1 x3; (20, 12, 10, 10, 3) W2 x1
+[T2-6] Q(zeta_6) mult(incr) (13, 7, 5, 3) lambda=3 solves=3264 raw=53 good=6 pairs=11 11-sets=8  (21, 13, 10, 9, 2) W1 x7; (20, 12, 10, 10, 3) W2 x1
+[T2-7] Q(zeta_6) mult(incr) (12, 7, 4, 5) lambda=3 solves=3328 raw=64 good=6 pairs=6 11-sets=4  (21, 13, 10, 9, 2) W1 x3; (20, 12, 10, 10, 3) W2 x1
+[T2-8] Q(zeta_6) mult(incr) (13, 7, 5, 3) lambda=3 solves=3264 raw=53 good=6 pairs=11 11-sets=8  (21, 13, 10, 9, 2) W1 x7; (20, 12, 10, 10, 3) W2 x1
+[C-0] Q(zeta_12) mult(incr) (3, 14, 5, 6) lambda=3 solves=3456 raw=68 good=1 pairs=0 11-sets=0
+[C-1] Q(zeta_12) mult(incr) (3, 14, 5, 6) lambda=3 solves=3456 raw=68 good=1 pairs=0 11-sets=0
+[C-2] Q(zeta_12) mult(incr) (3, 14, 5, 6) lambda=3 solves=3456 raw=68 good=1 pairs=0 11-sets=0
+[C-3] Q(zeta_12) mult(incr) (5, 14, 4, 5) lambda=3 solves=3456 raw=68 good=1 pairs=0 11-sets=0
+[C-4] Q(zeta_12) mult(incr) (5, 14, 4, 5) lambda=3 solves=3456 raw=68 good=1 pairs=0 11-sets=0
+[C-5] Q(zeta_12) mult(incr) (5, 14, 4, 5) lambda=3 solves=3456 raw=68 good=1 pairs=0 11-sets=0
+[C-6] Q(zeta_12) mult(incr) (6, 14, 5, 3) lambda=3 solves=3456 raw=68 good=1 pairs=0 11-sets=0
+[C-7] Q(zeta_12) mult(incr) (6, 14, 5, 3) lambda=3 solves=3456 raw=68 good=1 pairs=0 11-sets=0
+[C-8] Q(zeta_12) mult(incr) (6, 14, 5, 3) lambda=3 solves=3456 raw=68 good=1 pairs=0 11-sets=0
+[R9-0] Q(zeta_9) mult(incr) (7, 7, 7, 7) lambda=2 solves=3584 raw=37 good=2 pairs=1 11-sets=0
+[R9-1] Q(zeta_9) mult(incr) (7, 7, 7, 7) lambda=2 solves=3584 raw=37 good=2 pairs=1 11-sets=0
+[R9-2] Q(zeta_9) mult(incr) (7, 7, 7, 7) lambda=2 solves=3584 raw=37 good=2 pairs=1 11-sets=0
+[R9-3] Q(zeta_9) mult(incr) (7, 7, 7, 7) lambda=2 solves=3584 raw=37 good=2 pairs=1 11-sets=0
+[R9-4] Q(zeta_9) mult(incr) (7, 7, 7, 7) lambda=2 solves=3584 raw=37 good=2 pairs=1 11-sets=0
+[R9-5] Q(zeta_9) mult(incr) (7, 7, 7, 7) lambda=2 solves=3584 raw=37 good=2 pairs=1 11-sets=0
+[R9-6] Q(zeta_9) mult(incr) (7, 7, 7, 7) lambda=2 solves=3584 raw=37 good=2 pairs=1 11-sets=0
+[R9-7] Q(zeta_9) mult(incr) (7, 7, 7, 7) lambda=2 solves=3584 raw=37 good=2 pairs=1 11-sets=0
+[R9-8] Q(zeta_9) mult(incr) (7, 7, 7, 7) lambda=2 solves=3584 raw=37 good=2 pairs=1 11-sets=0
+TOTAL 11-point <=5-distance sets found from E8(4) bases: 128; by (vector, class): {((21, 13, 10, 9, 2), 'W1'): 105, ((18, 12, 10, 12, 3), 'W3'): 9, ((20, 12, 10, 10, 3), 'W2'): 14}
+TOTAL counterexamples in Branch B1: 0; time X

@@ -1,0 +1,1 @@
+level 7 join: 111 survivors of level 6 (level-6 survivors: 111), 4096 vectors each; 270 pass the 6-point test, 270 pass the 6-point deletion test (for n = 7 the deletions are the 6-point subsets); 37 orbits; time X

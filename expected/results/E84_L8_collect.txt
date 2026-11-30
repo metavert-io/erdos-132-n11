@@ -1,0 +1,1 @@
+level 8: input 14, two-circle 0, P0 (minors) 0, P1 (saturation) 0, survivors 14; survivor dimensions {0: 14}; coverage complete: True

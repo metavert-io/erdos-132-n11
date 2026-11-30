@@ -1,0 +1,19 @@
+{
+  "title": "Two rare distances among eleven points in the plane: Erdős Problem #132 for n = 11",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Radoff, Jon"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Erdős problems",
+    "distinct distances",
+    "few-distance sets",
+    "computer-assisted proof",
+    "Gröbner bases"
+  ],
+  "description": "A computer-assisted proof, with exact and reproducible computations, that every set of 11 points in the plane has at least two distinct distances that each occur at least once and at most 11 times (the case n = 11 of Erdős Problem #132). It does not use Wei's classification of 11-point five-distance sets, and it does not rely on Shinohara's classification of 8-point four-distance sets (re-derived here by exact computation). Includes the note (CC BY 4.0), the verification code and data (MIT), and a reproduction script. The work was produced by an AI agent pipeline directed by Jon Radoff; see the README for details and credits.",
+  "notes": "The note is licensed CC BY 4.0 (c) 2026 Jon Radoff; code and data are MIT (c) 2026 Metavert LLC."
+}

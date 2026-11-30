@@ -1,0 +1,1 @@
+level 7: 111 survivors of level 6; extensions passing the 6-point test 270, the deletion test 270; 37 orbits; 36 survive the Cayley-Menger test; time X

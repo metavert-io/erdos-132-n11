@@ -1,0 +1,1 @@
+level 8 join: 36 survivors of level 7 (level-6 survivors: 111), 16384 vectors each; 80 pass the 6-point test, 80 pass the 7-point deletion test; 14 orbits; time X

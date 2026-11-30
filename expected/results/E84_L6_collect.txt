@@ -1,0 +1,1 @@
+level 6: input 67685, two-circle 14012, P0 (minors) 48707, P1 (saturation) 4855, survivors 111; survivor dimensions {0: 107, 1: 4}; coverage complete: True

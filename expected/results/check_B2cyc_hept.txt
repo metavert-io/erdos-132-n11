@@ -1,0 +1,120 @@
+classes with <=4 blocks: 73  by k: {1: 1, 2: 8, 3: 31, 4: 33}
+Burnside orbit count: 73.0  total partitions: 715
+[0] lab=(0, 0, 0, 0, 0, 0, 0) k=1 dimV_P=0 nodes=1 leaves=1 valid=1 posdim=0 offtorus/outofrange=5  Xs
+   VALID angles/pi= [0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[1] lab=(0, 0, 0, 0, 0, 0, 1) k=2 dimV_P=0 nodes=1 leaves=1 valid=1 posdim=0 offtorus/outofrange=5  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[2] lab=(0, 0, 0, 0, 0, 1, 1) k=2 dimV_P=0 nodes=1 leaves=1 valid=1 posdim=0 offtorus/outofrange=7  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[3] lab=(0, 0, 0, 0, 1, 0, 1) k=2 dimV_P=0 nodes=1 leaves=1 valid=1 posdim=0 offtorus/outofrange=5  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[4] lab=(0, 0, 0, 0, 1, 1, 1) k=2 dimV_P=0 nodes=1 leaves=1 valid=1 posdim=0 offtorus/outofrange=5  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[5] lab=(0, 0, 0, 1, 0, 0, 1) k=2 dimV_P=0 nodes=28 leaves=11 valid=7 posdim=0 offtorus/outofrange=55  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[6] lab=(0, 0, 0, 1, 0, 1, 1) k=2 dimV_P=0 nodes=1 leaves=1 valid=1 posdim=0 offtorus/outofrange=5  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[7] lab=(0, 0, 1, 0, 0, 1, 1) k=2 dimV_P=0 nodes=20 leaves=10 valid=5 posdim=0 offtorus/outofrange=45  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[8] lab=(0, 0, 1, 0, 1, 0, 1) k=2 dimV_P=0 nodes=1 leaves=1 valid=1 posdim=0 offtorus/outofrange=7  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[9] lab=(0, 0, 0, 0, 0, 1, 2) k=3 dimV_P=0 nodes=1 leaves=1 valid=1 posdim=0 offtorus/outofrange=7  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[10] lab=(0, 0, 0, 0, 1, 0, 2) k=3 dimV_P=0 nodes=1 leaves=1 valid=1 posdim=0 offtorus/outofrange=5  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[11] lab=(0, 0, 0, 0, 1, 1, 2) k=3 dimV_P=0 nodes=1 leaves=1 valid=1 posdim=0 offtorus/outofrange=7  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[12] lab=(0, 0, 0, 0, 1, 2, 1) k=3 dimV_P=1 nodes=29 leaves=5 valid=1 posdim=0 offtorus/outofrange=27  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[13] lab=(0, 0, 0, 1, 0, 0, 2) k=3 dimV_P=0 nodes=9 leaves=2 valid=1 posdim=0 offtorus/outofrange=9  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[14] lab=(0, 0, 0, 1, 0, 1, 2) k=3 dimV_P=0 nodes=1 leaves=1 valid=1 posdim=0 offtorus/outofrange=5  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[15] lab=(0, 0, 0, 1, 0, 2, 1) k=3 dimV_P=0 nodes=9 leaves=3 valid=1 posdim=0 offtorus/outofrange=13  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[16] lab=(0, 0, 0, 1, 0, 2, 2) k=3 dimV_P=0 nodes=13 leaves=4 valid=1 posdim=0 offtorus/outofrange=11  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[17] lab=(0, 0, 0, 1, 1, 1, 2) k=3 dimV_P=0 nodes=1 leaves=1 valid=1 posdim=0 offtorus/outofrange=5  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[18] lab=(0, 0, 0, 1, 1, 2, 1) k=3 dimV_P=0 nodes=1 leaves=1 valid=1 posdim=0 offtorus/outofrange=5  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[19] lab=(0, 0, 0, 1, 1, 2, 2) k=3 dimV_P=0 nodes=13 leaves=7 valid=1 posdim=0 offtorus/outofrange=17  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[20] lab=(0, 0, 0, 1, 2, 1, 2) k=3 dimV_P=0 nodes=1 leaves=1 valid=1 posdim=0 offtorus/outofrange=5  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[21] lab=(0, 0, 0, 1, 2, 2, 1) k=3 dimV_P=1 nodes=49 leaves=9 valid=1 posdim=0 offtorus/outofrange=41  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[22] lab=(0, 0, 1, 0, 0, 1, 2) k=3 dimV_P=0 nodes=33 leaves=14 valid=1 posdim=0 offtorus/outofrange=55  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[23] lab=(0, 0, 1, 0, 0, 2, 2) k=3 dimV_P=1 nodes=69 leaves=26 valid=1 posdim=0 offtorus/outofrange=103  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[24] lab=(0, 0, 1, 0, 1, 0, 2) k=3 dimV_P=0 nodes=1 leaves=1 valid=1 posdim=0 offtorus/outofrange=7  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[25] lab=(0, 0, 1, 0, 1, 1, 2) k=3 dimV_P=0 nodes=9 leaves=1 valid=1 posdim=0 offtorus/outofrange=5  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[26] lab=(0, 0, 1, 0, 1, 2, 1) k=3 dimV_P=0 nodes=9 leaves=3 valid=1 posdim=0 offtorus/outofrange=13  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[27] lab=(0, 0, 1, 0, 1, 2, 2) k=3 dimV_P=0 nodes=1 leaves=1 valid=1 posdim=0 offtorus/outofrange=7  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[28] lab=(0, 0, 1, 0, 2, 0, 1) k=3 dimV_P=1 nodes=37 leaves=19 valid=1 posdim=0 offtorus/outofrange=63  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[29] lab=(0, 0, 1, 0, 2, 1, 1) k=3 dimV_P=0 nodes=13 leaves=5 valid=1 posdim=0 offtorus/outofrange=21  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[30] lab=(0, 0, 1, 0, 2, 1, 2) k=3 dimV_P=0 nodes=13 leaves=5 valid=1 posdim=0 offtorus/outofrange=21  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[31] lab=(0, 0, 1, 0, 2, 2, 1) k=3 dimV_P=0 nodes=13 leaves=8 valid=1 posdim=0 offtorus/outofrange=37  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[32] lab=(0, 0, 1, 1, 0, 2, 1) k=3 dimV_P=0 nodes=9 leaves=5 valid=1 posdim=0 offtorus/outofrange=21  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[33] lab=(0, 0, 1, 1, 0, 2, 2) k=3 dimV_P=1 nodes=13 leaves=8 valid=1 posdim=0 offtorus/outofrange=31  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[34] lab=(0, 0, 1, 2, 0, 1, 2) k=3 dimV_P=0 nodes=13 leaves=6 valid=1 posdim=0 offtorus/outofrange=35  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[35] lab=(0, 0, 1, 2, 0, 2, 1) k=3 dimV_P=1 nodes=41 leaves=14 valid=1 posdim=0 offtorus/outofrange=49  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[36] lab=(0, 0, 1, 2, 1, 2, 1) k=3 dimV_P=1 nodes=65 leaves=20 valid=1 posdim=0 offtorus/outofrange=55  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[37] lab=(0, 1, 0, 1, 0, 1, 2) k=3 dimV_P=0 nodes=21 leaves=11 valid=1 posdim=0 offtorus/outofrange=29  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[38] lab=(0, 1, 0, 1, 2, 0, 2) k=3 dimV_P=0 nodes=1 leaves=1 valid=1 posdim=0 offtorus/outofrange=7  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[39] lab=(0, 1, 0, 2, 0, 1, 2) k=3 dimV_P=0 nodes=9 leaves=5 valid=1 posdim=0 offtorus/outofrange=27  Xs
+   VALID angles/pi= [0.14285714285714288, 0.14285714285714288, 0.14285714285714288]  #distinct= 2  distinct sq values= [0.198062264195, 0.643104132108]  minpolys= ['x^6 - x^5 + x^4 - x^3 + x^2 - x + 1']
+[40] lab=(0, 0, 0, 0, 1, 2, 3) k=4 dimV_P=1 nodes=17 leaves=3 valid=0 posdim=0 offtorus/outofrange=12  Xs
+[41] lab=(0, 0, 0, 1, 0, 2, 3) k=4 dimV_P=1 nodes=17 leaves=1 valid=0 posdim=0 offtorus/outofrange=6  Xs
+[42] lab=(0, 0, 0, 1, 1, 2, 3) k=4 dimV_P=1 nodes=21 leaves=10 valid=0 posdim=0 offtorus/outofrange=52  Xs
+[43] lab=(0, 0, 0, 1, 2, 1, 3) k=4 dimV_P=1 nodes=9 leaves=5 valid=0 posdim=0 offtorus/outofrange=20  Xs
+[44] lab=(0, 0, 0, 1, 2, 2, 3) k=4 dimV_P=1 nodes=17 leaves=0 valid=0 posdim=0 offtorus/outofrange=0  Xs
+[45] lab=(0, 0, 0, 1, 2, 3, 1) k=4 dimV_P=1 nodes=17 leaves=0 valid=0 posdim=0 offtorus/outofrange=0  Xs
+[46] lab=(0, 0, 1, 0, 0, 2, 3) k=4 dimV_P=1 nodes=45 leaves=19 valid=0 posdim=0 offtorus/outofrange=106  Xs
+[47] lab=(0, 0, 1, 0, 1, 2, 3) k=4 dimV_P=1 nodes=17 leaves=6 valid=0 posdim=0 offtorus/outofrange=18  Xs
+[48] lab=(0, 0, 1, 0, 2, 0, 3) k=4 dimV_P=1 nodes=17 leaves=11 valid=0 posdim=0 offtorus/outofrange=36  Xs
+[49] lab=(0, 0, 1, 0, 2, 1, 3) k=4 dimV_P=1 nodes=25 leaves=13 valid=0 posdim=0 offtorus/outofrange=54  Xs
+[50] lab=(0, 0, 1, 0, 2, 2, 3) k=4 dimV_P=1 nodes=17 leaves=10 valid=0 posdim=0 offtorus/outofrange=38  Xs
+[51] lab=(0, 0, 1, 0, 2, 3, 1) k=4 dimV_P=1 nodes=57 leaves=31 valid=0 posdim=1 offtorus/outofrange=120  Xs
+   POSDIM leaf labels= [('s', 1), ('s', 1), ('s', 2), ('s', 1), ('s', 1), ('s', 1), ('s', 0)]  dim= 1
+[52] lab=(0, 0, 1, 0, 2, 3, 2) k=4 dimV_P=1 nodes=25 leaves=9 valid=0 posdim=0 offtorus/outofrange=36  Xs
+[53] lab=(0, 0, 1, 0, 2, 3, 3) k=4 dimV_P=1 nodes=21 leaves=9 valid=0 posdim=0 offtorus/outofrange=46  Xs
+[54] lab=(0, 0, 1, 1, 0, 2, 3) k=4 dimV_P=1 nodes=33 leaves=16 valid=0 posdim=0 offtorus/outofrange=58  Xs
+[55] lab=(0, 0, 1, 1, 2, 2, 3) k=4 dimV_P=1 nodes=17 leaves=10 valid=0 posdim=0 offtorus/outofrange=48  Xs
+[56] lab=(0, 0, 1, 1, 2, 3, 2) k=4 dimV_P=1 nodes=21 leaves=10 valid=0 posdim=0 offtorus/outofrange=42  Xs
+[57] lab=(0, 0, 1, 2, 0, 1, 3) k=4 dimV_P=1 nodes=25 leaves=14 valid=0 posdim=0 offtorus/outofrange=60  Xs
+[58] lab=(0, 0, 1, 2, 0, 2, 3) k=4 dimV_P=1 nodes=17 leaves=9 valid=0 posdim=0 offtorus/outofrange=36  Xs
+[59] lab=(0, 0, 1, 2, 0, 3, 1) k=4 dimV_P=1 nodes=61 leaves=33 valid=0 posdim=1 offtorus/outofrange=136  Xs
+   POSDIM leaf labels= [('s', 1), ('s', 1), ('s', 2), ('s', 3), ('s', 1), ('s', 1), ('s', 0)]  dim= 1
+[60] lab=(0, 0, 1, 2, 1, 2, 3) k=4 dimV_P=1 nodes=21 leaves=10 valid=0 posdim=0 offtorus/outofrange=38  Xs
+[61] lab=(0, 0, 1, 2, 1, 3, 1) k=4 dimV_P=1 nodes=25 leaves=15 valid=0 posdim=0 offtorus/outofrange=80  Xs
+[62] lab=(0, 0, 1, 2, 1, 3, 2) k=4 dimV_P=1 nodes=21 leaves=10 valid=0 posdim=0 offtorus/outofrange=40  Xs
+[63] lab=(0, 0, 1, 2, 2, 1, 3) k=4 dimV_P=1 nodes=85 leaves=37 valid=0 posdim=0 offtorus/outofrange=188  Xs
+[64] lab=(0, 0, 1, 2, 3, 1, 2) k=4 dimV_P=1 nodes=41 leaves=20 valid=0 posdim=0 offtorus/outofrange=100  Xs
+[65] lab=(0, 0, 1, 2, 3, 2, 1) k=4 dimV_P=2 nodes=117 leaves=39 valid=0 posdim=0 offtorus/outofrange=156  Xs
+[66] lab=(0, 1, 0, 1, 0, 2, 3) k=4 dimV_P=1 nodes=61 leaves=22 valid=0 posdim=1 offtorus/outofrange=78  Xs
+   POSDIM leaf labels= [('s', 1), ('s', 1), ('s', 1), ('s', 2), ('s', 1), ('s', 3), ('s', 1)]  dim= 1
+[67] lab=(0, 1, 0, 1, 2, 0, 3) k=4 dimV_P=1 nodes=17 leaves=4 valid=0 posdim=0 offtorus/outofrange=10  Xs
+[68] lab=(0, 1, 0, 1, 2, 3, 2) k=4 dimV_P=1 nodes=21 leaves=8 valid=0 posdim=0 offtorus/outofrange=20  Xs
+[69] lab=(0, 1, 0, 2, 0, 1, 3) k=4 dimV_P=1 nodes=29 leaves=6 valid=0 posdim=0 offtorus/outofrange=24  Xs
+[70] lab=(0, 1, 0, 2, 1, 2, 3) k=4 dimV_P=1 nodes=13 leaves=6 valid=0 posdim=0 offtorus/outofrange=24  Xs
+[71] lab=(0, 1, 0, 2, 1, 3, 2) k=4 dimV_P=1 nodes=21 leaves=8 valid=0 posdim=0 offtorus/outofrange=26  Xs
+[72] lab=(0, 1, 2, 0, 1, 2, 3) k=4 dimV_P=1 nodes=49 leaves=22 valid=0 posdim=0 offtorus/outofrange=62  Xs
+leaf variety counts checked against vdim(radical): 641
+total Xs

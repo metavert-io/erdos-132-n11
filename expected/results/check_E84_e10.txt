@@ -1,0 +1,1 @@
+level 10: 4 survivors of level 9; extensions passing the 6-point test 0, the deletion test 0; 0 orbits; not tested; time X

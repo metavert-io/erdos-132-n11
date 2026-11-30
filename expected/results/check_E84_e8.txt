@@ -1,0 +1,1 @@
+level 8: 36 survivors of level 7; extensions passing the 6-point test 80, the deletion test 80; 14 orbits; 14 survive the Cayley-Menger test; time X

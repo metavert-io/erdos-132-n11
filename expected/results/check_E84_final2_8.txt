@@ -1,0 +1,17 @@
+39 known 8-point sets, 15 similarity classes
+survivor 0000010102012010211001002233: 1 solutions -> ['T1-7']
+survivor 0000010102012011002231020321: 1 solutions -> ['T1-5']
+survivor 0000010102012011002231203031: 1 solutions -> ['T1-4']
+survivor 0000010102012011203031323021: 1 solutions -> ['T1-1']
+survivor 0000010102012011203032011333: 1 solutions -> ['T2-3']
+survivor 0000010102012011323021332201: 1 solutions -> ['T1-2']
+survivor 0000010211120321323012103303: 1 solutions -> ['T2-0']
+survivor 0000110120110311311012101000: 2 solutions -> ['Sq4', 'Sq4']
+survivor 0000110120210103020213032000: 2 solutions -> ['C-6', 'C-0']
+survivor 0000110120210103032003200303: 2 solutions -> ['C-3', 'C-3']
+survivor 0000120210102231230212131300: 1 solutions -> ['T1-0']
+survivor 0001231322213102310133120320: 3 solutions -> ['R9-0', 'R9-0', 'R9-0']
+survivor 0010120213023130323120332211: 3 solutions -> ['R7+', 'R7+', 'R7+']
+survivor 0011002233232303232013322100: 2 solutions -> ['R8', 'R8']
+survivors 14, solutions 22, realisations 22, similarity classes 15, unknown 0, known classes covered 15 of 15
+SECOND IMPLEMENTATION: E8(4) AGREES WITH THE KNOWN LIST; time X

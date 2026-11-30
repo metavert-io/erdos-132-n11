@@ -1,0 +1,265 @@
+Branch B1 (Sage re-check): 3-point extensions of the 39 8-point 4-distance bases keeping <= 5 distances
+  base R8                     |S|=8  #dist=4  mult(decr)=(4, 8, 8, 8)  d2(decr)=['4', '-zeta8^3+zeta8+2', '2', 'zeta8^3-zeta8+2']
+  base R7+                    |S|=8  #dist=4  mult(decr)=(7, 7, 7, 7)  d2(decr)=['-zeta28^10+zeta28^8-zeta28^6+zeta28^4+3', '-zeta28^8+zeta28^6+2', '1', 'zeta28^10-zeta28^4+2']
+  base SqApex                 |S|=8  #dist=4  mult(decr)=(2, 12, 2, 12)  d2(decr)=['-2*zeta12^3+4*zeta12+4', '-zeta12^3+2*zeta12+2', '2', '1']
+  base T1-del(0,0)            |S|=8  #dist=4  mult(decr)=(4, 7, 7, 10)  d2(decr)=['7', '4', '3', '1']
+  base T1-del(1,0)            |S|=8  #dist=4  mult(decr)=(4, 5, 7, 12)  d2(decr)=['7', '4', '3', '1']
+  base T1-del(0,1)            |S|=8  #dist=4  mult(decr)=(4, 6, 7, 11)  d2(decr)=['7', '4', '3', '1']
+  base T1-del(-1,1)           |S|=8  #dist=4  mult(decr)=(4, 5, 7, 12)  d2(decr)=['7', '4', '3', '1']
+  base T1-del(-1,0)           |S|=8  #dist=4  mult(decr)=(3, 5, 7, 13)  d2(decr)=['7', '4', '3', '1']
+  base T1-del(0,-1)           |S|=8  #dist=4  mult(decr)=(2, 6, 7, 13)  d2(decr)=['7', '4', '3', '1']
+  base T1-del(1,-1)           |S|=8  #dist=4  mult(decr)=(3, 5, 7, 13)  d2(decr)=['7', '4', '3', '1']
+  base T1-del(1,1)            |S|=8  #dist=4  mult(decr)=(2, 5, 7, 14)  d2(decr)=['7', '4', '3', '1']
+  base T1-del(-1,2)           |S|=8  #dist=4  mult(decr)=(2, 5, 7, 14)  d2(decr)=['7', '4', '3', '1']
+  base T2-del(0,0)            |S|=8  #dist=4  mult(decr)=(6, 5, 7, 10)  d2(decr)=['7', '4', '3', '1']
+  base T2-del(1,0)            |S|=8  #dist=4  mult(decr)=(6, 5, 7, 10)  d2(decr)=['7', '4', '3', '1']
+  base T2-del(0,1)            |S|=8  #dist=4  mult(decr)=(6, 5, 7, 10)  d2(decr)=['7', '4', '3', '1']
+  base T2-del(-1,1)           |S|=8  #dist=4  mult(decr)=(5, 4, 7, 12)  d2(decr)=['7', '4', '3', '1']
+  base T2-del(-1,2)           |S|=8  #dist=4  mult(decr)=(3, 5, 7, 13)  d2(decr)=['7', '4', '3', '1']
+  base T2-del(1,1)            |S|=8  #dist=4  mult(decr)=(5, 4, 7, 12)  d2(decr)=['7', '4', '3', '1']
+  base T2-del(2,0)            |S|=8  #dist=4  mult(decr)=(3, 5, 7, 13)  d2(decr)=['7', '4', '3', '1']
+  base T2-del(1,-1)           |S|=8  #dist=4  mult(decr)=(5, 4, 7, 12)  d2(decr)=['7', '4', '3', '1']
+  base T2-del(0,-1)           |S|=8  #dist=4  mult(decr)=(3, 5, 7, 13)  d2(decr)=['7', '4', '3', '1']
+  base C-del('1',0)           |S|=8  #dist=4  mult(decr)=(6, 5, 14, 3)  d2(decr)=['-12*zeta12^3+24*zeta12+21', '-6*zeta12^3+12*zeta12+12', '-3*zeta12^3+6*zeta12+6', '3']
+  base C-del('1',1)           |S|=8  #dist=4  mult(decr)=(6, 5, 14, 3)  d2(decr)=['-12*zeta12^3+24*zeta12+21', '-6*zeta12^3+12*zeta12+12', '-3*zeta12^3+6*zeta12+6', '3']
+  base C-del('1',2)           |S|=8  #dist=4  mult(decr)=(6, 5, 14, 3)  d2(decr)=['-12*zeta12^3+24*zeta12+21', '-6*zeta12^3+12*zeta12+12', '-3*zeta12^3+6*zeta12+6', '3']
+  base C-del('1+r3',0)        |S|=8  #dist=4  mult(decr)=(5, 4, 14, 5)  d2(decr)=['-12*zeta12^3+24*zeta12+21', '-6*zeta12^3+12*zeta12+12', '-3*zeta12^3+6*zeta12+6', '3']
+  base C-del('1+r3',1)        |S|=8  #dist=4  mult(decr)=(5, 4, 14, 5)  d2(decr)=['-12*zeta12^3+24*zeta12+21', '-6*zeta12^3+12*zeta12+12', '-3*zeta12^3+6*zeta12+6', '3']
+  base C-del('1+r3',2)        |S|=8  #dist=4  mult(decr)=(5, 4, 14, 5)  d2(decr)=['-12*zeta12^3+24*zeta12+21', '-6*zeta12^3+12*zeta12+12', '-3*zeta12^3+6*zeta12+6', '3']
+  base C-del('-(2+r3)',0)     |S|=8  #dist=4  mult(decr)=(3, 5, 14, 6)  d2(decr)=['-12*zeta12^3+24*zeta12+21', '-6*zeta12^3+12*zeta12+12', '-3*zeta12^3+6*zeta12+6', '3']
+  base C-del('-(2+r3)',1)     |S|=8  #dist=4  mult(decr)=(3, 5, 14, 6)  d2(decr)=['-12*zeta12^3+24*zeta12+21', '-6*zeta12^3+12*zeta12+12', '-3*zeta12^3+6*zeta12+6', '3']
+  base C-del('-(2+r3)',2)     |S|=8  #dist=4  mult(decr)=(3, 5, 14, 6)  d2(decr)=['-12*zeta12^3+24*zeta12+21', '-6*zeta12^3+12*zeta12+12', '-3*zeta12^3+6*zeta12+6', '3']
+  base R9-delz9^0             |S|=8  #dist=4  mult(decr)=(7, 7, 7, 7)  d2(decr)=['-zeta36^10+zeta36^4+zeta36^2+2', '3', 'zeta36^10-zeta36^8+2', 'zeta36^8-zeta36^4-zeta36^2+2']
+  base R9-delz9^1             |S|=8  #dist=4  mult(decr)=(7, 7, 7, 7)  d2(decr)=['-zeta36^10+zeta36^4+zeta36^2+2', '3', 'zeta36^10-zeta36^8+2', 'zeta36^8-zeta36^4-zeta36^2+2']
+  base R9-delz9^2             |S|=8  #dist=4  mult(decr)=(7, 7, 7, 7)  d2(decr)=['-zeta36^10+zeta36^4+zeta36^2+2', '3', 'zeta36^10-zeta36^8+2', 'zeta36^8-zeta36^4-zeta36^2+2']
+  base R9-delz9^3             |S|=8  #dist=4  mult(decr)=(7, 7, 7, 7)  d2(decr)=['-zeta36^10+zeta36^4+zeta36^2+2', '3', 'zeta36^10-zeta36^8+2', 'zeta36^8-zeta36^4-zeta36^2+2']
+  base R9-delz9^4             |S|=8  #dist=4  mult(decr)=(7, 7, 7, 7)  d2(decr)=['-zeta36^10+zeta36^4+zeta36^2+2', '3', 'zeta36^10-zeta36^8+2', 'zeta36^8-zeta36^4-zeta36^2+2']
+  base R9-delz9^5             |S|=8  #dist=4  mult(decr)=(7, 7, 7, 7)  d2(decr)=['-zeta36^10+zeta36^4+zeta36^2+2', '3', 'zeta36^10-zeta36^8+2', 'zeta36^8-zeta36^4-zeta36^2+2']
+  base R9-delz9^6             |S|=8  #dist=4  mult(decr)=(7, 7, 7, 7)  d2(decr)=['-zeta36^10+zeta36^4+zeta36^2+2', '3', 'zeta36^10-zeta36^8+2', 'zeta36^8-zeta36^4-zeta36^2+2']
+  base R9-delz9^7             |S|=8  #dist=4  mult(decr)=(7, 7, 7, 7)  d2(decr)=['-zeta36^10+zeta36^4+zeta36^2+2', '3', 'zeta36^10-zeta36^8+2', 'zeta36^8-zeta36^4-zeta36^2+2']
+  base R9-delz9^8             |S|=8  #dist=4  mult(decr)=(7, 7, 7, 7)  d2(decr)=['-zeta36^10+zeta36^4+zeta36^2+2', '3', 'zeta36^10-zeta36^8+2', 'zeta36^8-zeta36^4-zeta36^2+2']
+base similarity classes (within the same field; different fields => different chord-ratio fields, checked below): 15
+  class rep R8                   mult(decr)=(4, 8, 8, 8)  members=['R8']
+  class rep R7+                  mult(decr)=(7, 7, 7, 7)  members=['R7+']
+  class rep SqApex               mult(decr)=(2, 12, 2, 12)  members=['SqApex']
+  class rep T1-del(0,0)          mult(decr)=(4, 7, 7, 10)  members=['T1-del(0,0)']
+  class rep T1-del(1,0)          mult(decr)=(4, 5, 7, 12)  members=['T1-del(1,0)', 'T1-del(-1,1)']
+  class rep T1-del(0,1)          mult(decr)=(4, 6, 7, 11)  members=['T1-del(0,1)']
+  class rep T1-del(-1,0)         mult(decr)=(3, 5, 7, 13)  members=['T1-del(-1,0)', 'T1-del(1,-1)', 'T2-del(-1,2)', 'T2-del(2,0)', 'T2-del(0,-1)']
+  class rep T1-del(0,-1)         mult(decr)=(2, 6, 7, 13)  members=['T1-del(0,-1)']
+  class rep T1-del(1,1)          mult(decr)=(2, 5, 7, 14)  members=['T1-del(1,1)', 'T1-del(-1,2)']
+  class rep T2-del(0,0)          mult(decr)=(6, 5, 7, 10)  members=['T2-del(0,0)', 'T2-del(1,0)', 'T2-del(0,1)']
+  class rep T2-del(-1,1)         mult(decr)=(5, 4, 7, 12)  members=['T2-del(-1,1)', 'T2-del(1,1)', 'T2-del(1,-1)']
+  class rep C-del('1',0)         mult(decr)=(6, 5, 14, 3)  members=["C-del('1',0)", "C-del('1',1)", "C-del('1',2)"]
+  class rep C-del('1+r3',0)      mult(decr)=(5, 4, 14, 5)  members=["C-del('1+r3',0)", "C-del('1+r3',1)", "C-del('1+r3',2)"]
+  class rep C-del('-(2+r3)',0)   mult(decr)=(3, 5, 14, 6)  members=["C-del('-(2+r3)',0)", "C-del('-(2+r3)',1)", "C-del('-(2+r3)',2)"]
+  class rep R9-delz9^0           mult(decr)=(7, 7, 7, 7)  members=['R9-delz9^0', 'R9-delz9^1', 'R9-delz9^2', 'R9-delz9^3', 'R9-delz9^4', 'R9-delz9^5', 'R9-delz9^6', 'R9-delz9^7', 'R9-delz9^8']
+  cross-field pair R7+ / R9-delz9^0 equal vectors; distance ratios certified different: True
+    R8: candidates=1 (no-new-value 0), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 312, 'irr_pts': 496, 'tangent': 0, 'circum': 56}, 3-ext=0  [Xs]
+    R7+: candidates=0 (no-new-value 0), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 336, 'irr_pts': 434, 'tangent': 0, 'circum': 56}, 3-ext=0  [Xs]
+    SqApex: candidates=0 (no-new-value 0), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 536, 'irr_pts': 244, 'tangent': 0, 'circum': 56}, 3-ext=0  [Xs]
+    T1-del(0,0): candidates=6 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 512, 'irr_pts': 282, 'tangent': 27, 'circum': 52}, 3-ext=8  [Xs]
+      ext ['0', '2', '-zeta12^2+2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['0', '2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['0', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['0', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['0', '2*zeta12^2', 'zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['0', '2*zeta12^2-2', 'zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['2', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(18, 12, 10, 12, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W3
+      ext ['2*zeta12^2', '2*zeta12^2-2', 'zeta12^2-2']  mult(incr)=(18, 12, 10, 12, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W3
+    T1-del(1,0): candidates=7 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 524, 'irr_pts': 258, 'tangent': 29, 'circum': 52}, 3-ext=8  [Xs]
+      ext ['1', 'zeta12^2-2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['1', 'zeta12^2-2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['1', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['1', '-zeta12^2+2', '2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['1', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['1', '2*zeta12^2', '2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2-2', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(20, 12, 10, 10, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W2
+      ext ['-zeta12^2+2', '2*zeta12^2', '2']  mult(incr)=(18, 12, 10, 12, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W3
+    T1-del(0,1): candidates=7 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 518, 'irr_pts': 270, 'tangent': 28, 'circum': 52}, 3-ext=8  [Xs]
+      ext ['zeta12^2', '-zeta12^2+2', '2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2', 'zeta12^2-2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2', 'zeta12^2-2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2', '2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '2', '2*zeta12^2']  mult(incr)=(18, 12, 10, 12, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W3
+      ext ['zeta12^2-2', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(18, 12, 10, 12, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W3
+    T1-del(-1,1): candidates=7 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 524, 'irr_pts': 258, 'tangent': 29, 'circum': 52}, 3-ext=8  [Xs]
+      ext ['zeta12^2-1', '-zeta12^2+2', '2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2-1', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2-1', 'zeta12^2-2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2-1', 'zeta12^2-2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2-1', '2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2-1', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '2', '2*zeta12^2']  mult(incr)=(20, 12, 10, 10, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W2
+      ext ['zeta12^2-2', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(18, 12, 10, 12, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W3
+    T1-del(-1,0): candidates=6 (no-new-value 2), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 522, 'irr_pts': 254, 'tangent': 31, 'circum': 51}, 3-ext=8  [Xs]
+      ext ['-1', '-zeta12^2+2', '2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', 'zeta12^2-2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', 'zeta12^2-2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2-2', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(20, 12, 10, 10, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W2
+    T1-del(0,-1): candidates=6 (no-new-value 2), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 514, 'irr_pts': 262, 'tangent': 32, 'circum': 50}, 3-ext=8  [Xs]
+      ext ['-zeta12^2', '-zeta12^2+2', '2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2', 'zeta12^2-2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2', 'zeta12^2-2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2', '2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2-2', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+    T1-del(1,-1): candidates=6 (no-new-value 2), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 522, 'irr_pts': 254, 'tangent': 31, 'circum': 51}, 3-ext=8  [Xs]
+      ext ['-zeta12^2+1', '-zeta12^2+2', '2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+1', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+1', 'zeta12^2-2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+1', 'zeta12^2-2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+1', '2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+1', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '2', '2*zeta12^2']  mult(incr)=(20, 12, 10, 10, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W2
+      ext ['zeta12^2-2', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+    T1-del(1,1): candidates=9 (no-new-value 2), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 520, 'irr_pts': 250, 'tangent': 33, 'circum': 51}, 3-ext=12  [Xs]
+      ext ['zeta12^2+1', '-zeta12^2+2', '2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2+1', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2+1', 'zeta12^2-2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2+1', 'zeta12^2-2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2+1', '2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2+1', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '2', '2*zeta12^2']  mult(incr)=(20, 12, 10, 10, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W2
+      ext ['zeta12^2-2', '-zeta12^2-1', '-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2-2', '-zeta12^2-1', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2-2', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2-2', '2*zeta12^2-2', '-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2-1', '2*zeta12^2-2', '-2']  mult(incr)=(20, 12, 10, 10, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W2
+    T1-del(-1,2): candidates=9 (no-new-value 2), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 520, 'irr_pts': 250, 'tangent': 33, 'circum': 51}, 3-ext=12  [Xs]
+      ext ['-zeta12^2+2', '2*zeta12^2-1', '2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '2*zeta12^2-1', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '-2*zeta12^2+1', '2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '-2*zeta12^2+1', '-2*zeta12^2+2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '2', '-2*zeta12^2+2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['2*zeta12^2-1', 'zeta12^2-2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['2*zeta12^2-1', 'zeta12^2-2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['2*zeta12^2-1', '2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['2*zeta12^2-1', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-2*zeta12^2+1', '2', '-2*zeta12^2+2']  mult(incr)=(20, 12, 10, 10, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W2
+      ext ['zeta12^2-2', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(20, 12, 10, 10, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W2
+    T2-del(0,0): candidates=4 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 528, 'irr_pts': 266, 'tangent': 25, 'circum': 53}, 3-ext=4  [Xs]
+      ext ['0', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['0', '-zeta12^2+2', '-1']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['0', '2*zeta12^2', '-1']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '2*zeta12^2', '-1']  mult(incr)=(18, 12, 10, 12, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W3
+    T2-del(1,0): candidates=4 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 528, 'irr_pts': 266, 'tangent': 25, 'circum': 53}, 3-ext=4  [Xs]
+      ext ['1', '-1', '-zeta12^2+2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['1', '-1', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['1', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(18, 12, 10, 12, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W3
+    T2-del(0,1): candidates=4 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 528, 'irr_pts': 266, 'tangent': 25, 'circum': 53}, 3-ext=4  [Xs]
+      ext ['zeta12^2', '-1', '-zeta12^2+2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2', '-1', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(18, 12, 10, 12, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W3
+    T2-del(-1,1): candidates=6 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 532, 'irr_pts': 250, 'tangent': 28, 'circum': 52}, 3-ext=4  [Xs]
+      ext ['zeta12^2-1', '-1', '-zeta12^2+2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2-1', '-1', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2-1', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(20, 12, 10, 10, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W2
+    T2-del(-1,2): candidates=6 (no-new-value 2), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 522, 'irr_pts': 254, 'tangent': 31, 'circum': 51}, 3-ext=8  [Xs]
+      ext ['-1', '-zeta12^2+2', '2*zeta12^2-1']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '-zeta12^2+2', '-2*zeta12^2+1']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '-zeta12^2+2', '-2*zeta12^2+2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '2*zeta12^2-1', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '-2*zeta12^2+1', '-2*zeta12^2+2']  mult(incr)=(20, 12, 10, 10, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W2
+      ext ['-zeta12^2+2', '2*zeta12^2-1', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '-2*zeta12^2+1', '-2*zeta12^2+2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+    T2-del(1,1): candidates=6 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 532, 'irr_pts': 250, 'tangent': 28, 'circum': 52}, 3-ext=4  [Xs]
+      ext ['-1', 'zeta12^2+1', '-zeta12^2+2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', 'zeta12^2+1', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(20, 12, 10, 10, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W2
+      ext ['zeta12^2+1', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+    T2-del(2,0): candidates=6 (no-new-value 2), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 522, 'irr_pts': 254, 'tangent': 31, 'circum': 51}, 3-ext=8  [Xs]
+      ext ['-1', '-zeta12^2+2', '2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', 'zeta12^2-2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', 'zeta12^2-2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['zeta12^2-2', '2*zeta12^2', '2*zeta12^2-2']  mult(incr)=(20, 12, 10, 10, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W2
+    T2-del(1,-1): candidates=6 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 532, 'irr_pts': 250, 'tangent': 28, 'circum': 52}, 3-ext=4  [Xs]
+      ext ['-zeta12^2+1', '-1', '-zeta12^2+2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+1', '-1', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+1', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(20, 12, 10, 10, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W2
+    T2-del(0,-1): candidates=6 (no-new-value 2), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 522, 'irr_pts': 254, 'tangent': 31, 'circum': 51}, 3-ext=8  [Xs]
+      ext ['-zeta12^2', '-1', '-zeta12^2+2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2', '-1', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-1', '-zeta12^2+2', '2*zeta12^2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '2*zeta12^2', 'zeta12^2+2']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', '2*zeta12^2', '2*zeta12^2+1']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+      ext ['-zeta12^2+2', 'zeta12^2+2', '2*zeta12^2+1']  mult(incr)=(20, 12, 10, 10, 3)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W2
+      ext ['2*zeta12^2', 'zeta12^2+2', '2*zeta12^2+1']  mult(incr)=(21, 13, 10, 9, 2)  d2(incr)=['1', '3', '4', '7', '9']  counterexample=False  class=W1
+    C-del('1',0): candidates=1 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 532, 'irr_pts': 170, 'tangent': 28, 'circum': 54}, 3-ext=0  [Xs]
+    C-del('1',1): candidates=1 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 532, 'irr_pts': 170, 'tangent': 28, 'circum': 54}, 3-ext=0  [Xs]
+    C-del('1',2): candidates=1 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 532, 'irr_pts': 170, 'tangent': 28, 'circum': 54}, 3-ext=0  [Xs]
+    C-del('1+r3',0): candidates=1 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 532, 'irr_pts': 154, 'tangent': 28, 'circum': 54}, 3-ext=0  [Xs]
+    C-del('1+r3',1): candidates=1 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 532, 'irr_pts': 154, 'tangent': 28, 'circum': 54}, 3-ext=0  [Xs]
+    C-del('1+r3',2): candidates=1 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 532, 'irr_pts': 154, 'tangent': 28, 'circum': 54}, 3-ext=0  [Xs]
+    C-del('-(2+r3)',0): candidates=1 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 532, 'irr_pts': 152, 'tangent': 28, 'circum': 54}, 3-ext=0  [Xs]
+    C-del('-(2+r3)',1): candidates=1 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 532, 'irr_pts': 152, 'tangent': 28, 'circum': 54}, 3-ext=0  [Xs]
+    C-del('-(2+r3)',2): candidates=1 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 532, 'irr_pts': 152, 'tangent': 28, 'circum': 54}, 3-ext=0  [Xs]
+    R9-delz9^0: candidates=2 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 434, 'irr_pts': 294, 'tangent': 42, 'circum': 56}, 3-ext=0  [Xs]
+    R9-delz9^1: candidates=2 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 434, 'irr_pts': 294, 'tangent': 42, 'circum': 56}, 3-ext=0  [Xs]
+    R9-delz9^2: candidates=2 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 434, 'irr_pts': 294, 'tangent': 42, 'circum': 56}, 3-ext=0  [Xs]
+    R9-delz9^3: candidates=2 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 434, 'irr_pts': 294, 'tangent': 42, 'circum': 56}, 3-ext=0  [Xs]
+    R9-delz9^4: candidates=2 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 434, 'irr_pts': 294, 'tangent': 42, 'circum': 56}, 3-ext=0  [Xs]
+    R9-delz9^5: candidates=2 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 434, 'irr_pts': 294, 'tangent': 42, 'circum': 56}, 3-ext=0  [Xs]
+    R9-delz9^6: candidates=2 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 434, 'irr_pts': 294, 'tangent': 42, 'circum': 56}, 3-ext=0  [Xs]
+    R9-delz9^7: candidates=2 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 434, 'irr_pts': 294, 'tangent': 42, 'circum': 56}, 3-ext=0  [Xs]
+    R9-delz9^8: candidates=2 (no-new-value 1), irrational survivors=0, stats={'circle_pairs': 448, 'real_pts': 434, 'irr_pts': 294, 'tangent': 42, 'circum': 56}, 3-ext=0  [Xs]
+SUMMARY B1 (per base):
+  R8                     0   {}   counterexamples=0
+  R7+                    0   {}   counterexamples=0
+  SqApex                 0   {}   counterexamples=0
+  T1-del(0,0)            8   {'W1': 6, 'W3': 2}   counterexamples=0
+  T1-del(1,0)            8   {'W1': 6, 'W2': 1, 'W3': 1}   counterexamples=0
+  T1-del(0,1)            8   {'W1': 6, 'W3': 2}   counterexamples=0
+  T1-del(-1,1)           8   {'W1': 6, 'W2': 1, 'W3': 1}   counterexamples=0
+  T1-del(-1,0)           8   {'W1': 7, 'W2': 1}   counterexamples=0
+  T1-del(0,-1)           8   {'W1': 8}   counterexamples=0
+  T1-del(1,-1)           8   {'W1': 7, 'W2': 1}   counterexamples=0
+  T1-del(1,1)           12   {'W1': 10, 'W2': 2}   counterexamples=0
+  T1-del(-1,2)          12   {'W1': 10, 'W2': 2}   counterexamples=0
+  T2-del(0,0)            4   {'W1': 3, 'W3': 1}   counterexamples=0
+  T2-del(1,0)            4   {'W1': 3, 'W3': 1}   counterexamples=0
+  T2-del(0,1)            4   {'W1': 3, 'W3': 1}   counterexamples=0
+  T2-del(-1,1)           4   {'W1': 3, 'W2': 1}   counterexamples=0
+  T2-del(-1,2)           8   {'W1': 7, 'W2': 1}   counterexamples=0
+  T2-del(1,1)            4   {'W1': 3, 'W2': 1}   counterexamples=0
+  T2-del(2,0)            8   {'W1': 7, 'W2': 1}   counterexamples=0
+  T2-del(1,-1)           4   {'W1': 3, 'W2': 1}   counterexamples=0
+  T2-del(0,-1)           8   {'W1': 7, 'W2': 1}   counterexamples=0
+  C-del('1',0)           0   {}   counterexamples=0
+  C-del('1',1)           0   {}   counterexamples=0
+  C-del('1',2)           0   {}   counterexamples=0
+  C-del('1+r3',0)        0   {}   counterexamples=0
+  C-del('1+r3',1)        0   {}   counterexamples=0
+  C-del('1+r3',2)        0   {}   counterexamples=0
+  C-del('-(2+r3)',0)     0   {}   counterexamples=0
+  C-del('-(2+r3)',1)     0   {}   counterexamples=0
+  C-del('-(2+r3)',2)     0   {}   counterexamples=0
+  R9-delz9^0             0   {}   counterexamples=0
+  R9-delz9^1             0   {}   counterexamples=0
+  R9-delz9^2             0   {}   counterexamples=0
+  R9-delz9^3             0   {}   counterexamples=0
+  R9-delz9^4             0   {}   counterexamples=0
+  R9-delz9^5             0   {}   counterexamples=0
+  R9-delz9^6             0   {}   counterexamples=0
+  R9-delz9^7             0   {}   counterexamples=0
+  R9-delz9^8             0   {}   counterexamples=0
+TOTAL 128  by class {'W1': 105, 'W3': 9, 'W2': 14}

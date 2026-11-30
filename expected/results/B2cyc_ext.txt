@@ -1,0 +1,9 @@
+X = R7 (unit circumradius, vertices zeta_7^k) in Q(zeta_7); D(X) multiplicities [7, 7, 7] stats {'t': 3, 'nn': 2, 'lam': 2, 'triples': 35, 'solves': 945, 'raw': 8, 'good': 1}
+positive control: centre is a candidate: True new values at centre: ['1']
+  candidate () approx (0.0, 0.0) new 1
+m=1: 1 extension sets (|A|=8) {'compatible_pairs': 0, 'sets': 1}; multiplicity vectors (increasing distance): {(7, 7, 7, 7): 1}
+m=2: 0 extension sets (|A|=9) {'compatible_pairs': 0, 'sets': 0}; multiplicity vectors (increasing distance): {}
+m=3: 0 extension sets (|A|=10) {'compatible_pairs': 0, 'sets': 0}; multiplicity vectors (increasing distance): {}
+m=4: 0 extension sets (|A|=11) {'compatible_pairs': 0, 'sets': 0}; multiplicity vectors (increasing distance): {}; counterexamples: 0
+positive control R7+centre found as 1-point extension; distances 4 mult [7, 7, 7, 7]
+time X

@@ -1,0 +1,5 @@
+W1: multiplicities by increasing distance (21, 13, 10, 9, 2); 9-point 4-distance subsets: 4 ['T2', 'T1', 'T1', 'T1']
+W2: multiplicities by increasing distance (20, 12, 10, 10, 3); 9-point 4-distance subsets: 0 []
+W3: multiplicities by increasing distance (18, 12, 10, 12, 3); 9-point 4-distance subsets: 0 []
+sets from T1: similarity classes ['W1', 'W1', 'W1', 'W1', 'W1', 'W1']
+sets from T2: similarity classes ['W1', 'W1', 'W1']

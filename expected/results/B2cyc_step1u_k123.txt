@@ -1,0 +1,99 @@
+set partitions of 7 walk positions into <=4 blocks: 715; dihedral classes: 73; processing 40
+[(0, 0, 0, 0, 0, 0, 0)] k=1 pairs=[(0, 0)] primes kept=1 dims=[0]
+    point lab=(0, 0, 0, 0, 0, 0, 0) path=[] beta/pi=[0.14285714285714285] distinct14=2
+    *** <=THRESH VALUES: lab=(0, 0, 0, 0, 0, 0, 0) nvals=2 vals=[0.19806226419516176, 0.6431041321077906] geom_ok=True {'closure': True, 'all_triples_ccw': True, 'star_unit': True, 'others_lt_1': True}
+   done Xs  total Xs  stats {'primes': 1, 'zero_dim': 1, 'pts': 6, 'torus_pts': 6, 'valid_pts': 1, 'families': 0, 'branches': 0, 'dropped_coarse': 0, 'dropped_never': 0}
+[(0, 0, 0, 0, 0, 0, 1)] k=2 pairs=[(0, 0), (0, 1)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 1, 'zero_dim': 1, 'pts': 6, 'torus_pts': 6, 'valid_pts': 1, 'families': 0, 'branches': 0, 'dropped_coarse': 1, 'dropped_never': 0}
+[(0, 0, 0, 0, 0, 1, 1)] k=2 pairs=[(0, 0), (0, 1), (1, 1)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 1, 'zero_dim': 1, 'pts': 6, 'torus_pts': 6, 'valid_pts': 1, 'families': 0, 'branches': 0, 'dropped_coarse': 2, 'dropped_never': 1}
+[(0, 0, 0, 0, 1, 0, 1)] k=2 pairs=[(0, 0), (0, 1)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 1, 'zero_dim': 1, 'pts': 6, 'torus_pts': 6, 'valid_pts': 1, 'families': 0, 'branches': 0, 'dropped_coarse': 3, 'dropped_never': 2}
+[(0, 0, 0, 0, 1, 1, 1)] k=2 pairs=[(0, 0), (0, 1), (1, 1)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 1, 'zero_dim': 1, 'pts': 6, 'torus_pts': 6, 'valid_pts': 1, 'families': 0, 'branches': 0, 'dropped_coarse': 4, 'dropped_never': 4}
+[(0, 0, 0, 1, 0, 0, 1)] k=2 pairs=[(0, 0), (0, 1)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 1, 'zero_dim': 1, 'pts': 6, 'torus_pts': 6, 'valid_pts': 1, 'families': 0, 'branches': 0, 'dropped_coarse': 5, 'dropped_never': 4}
+[(0, 0, 0, 1, 0, 1, 1)] k=2 pairs=[(0, 0), (0, 1), (1, 1)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 1, 'zero_dim': 1, 'pts': 6, 'torus_pts': 6, 'valid_pts': 1, 'families': 0, 'branches': 0, 'dropped_coarse': 6, 'dropped_never': 4}
+[(0, 0, 1, 0, 0, 1, 1)] k=2 pairs=[(0, 0), (0, 1), (1, 1)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 1, 'zero_dim': 1, 'pts': 6, 'torus_pts': 6, 'valid_pts': 1, 'families': 0, 'branches': 0, 'dropped_coarse': 7, 'dropped_never': 5}
+[(0, 0, 1, 0, 1, 0, 1)] k=2 pairs=[(0, 0), (0, 1)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 1, 'zero_dim': 1, 'pts': 6, 'torus_pts': 6, 'valid_pts': 1, 'families': 0, 'branches': 0, 'dropped_coarse': 8, 'dropped_never': 5}
+[(0, 0, 0, 0, 0, 1, 2)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (1, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 1, 'zero_dim': 1, 'pts': 6, 'torus_pts': 6, 'valid_pts': 1, 'families': 0, 'branches': 0, 'dropped_coarse': 10, 'dropped_never': 5}
+[(0, 0, 0, 0, 1, 0, 2)] k=3 pairs=[(0, 0), (0, 1), (0, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 1, 'zero_dim': 1, 'pts': 6, 'torus_pts': 6, 'valid_pts': 1, 'families': 0, 'branches': 0, 'dropped_coarse': 12, 'dropped_never': 5}
+[(0, 0, 0, 0, 1, 1, 2)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (1, 1), (1, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 1, 'zero_dim': 1, 'pts': 6, 'torus_pts': 6, 'valid_pts': 1, 'families': 0, 'branches': 0, 'dropped_coarse': 16, 'dropped_never': 5}
+[(0, 0, 0, 0, 1, 2, 1)] k=3 pairs=[(0, 0), (0, 1), (1, 2)] primes kept=1 dims=[1]
+  prime dim=1 classes=['S0', 'S1', 'S2', 'T00', 'T01', 'T12'] path=[]
+    point lab=(0, 0, 0, 0, 1, 2, 1) path=['S2=T01'] beta/pi=[0.07040784080711618, 0.2183686367715353, 0.2816313632284647] distinct14=5
+   done Xs  total Xs  stats {'primes': 4, 'zero_dim': 3, 'pts': 22, 'torus_pts': 18, 'valid_pts': 2, 'families': 0, 'branches': 7, 'dropped_coarse': 26, 'dropped_never': 14}
+[(0, 0, 0, 1, 0, 0, 2)] k=3 pairs=[(0, 0), (0, 1), (0, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 4, 'zero_dim': 3, 'pts': 22, 'torus_pts': 18, 'valid_pts': 2, 'families': 0, 'branches': 7, 'dropped_coarse': 27, 'dropped_never': 14}
+[(0, 0, 0, 1, 0, 1, 2)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (1, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 4, 'zero_dim': 3, 'pts': 22, 'torus_pts': 18, 'valid_pts': 2, 'families': 0, 'branches': 7, 'dropped_coarse': 29, 'dropped_never': 15}
+[(0, 0, 0, 1, 0, 2, 1)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (1, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 4, 'zero_dim': 3, 'pts': 22, 'torus_pts': 18, 'valid_pts': 2, 'families': 0, 'branches': 7, 'dropped_coarse': 30, 'dropped_never': 15}
+[(0, 0, 0, 1, 0, 2, 2)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (2, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 4, 'zero_dim': 3, 'pts': 22, 'torus_pts': 18, 'valid_pts': 2, 'families': 0, 'branches': 7, 'dropped_coarse': 32, 'dropped_never': 15}
+[(0, 0, 0, 1, 1, 1, 2)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (1, 1), (1, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 4, 'zero_dim': 3, 'pts': 22, 'torus_pts': 18, 'valid_pts': 2, 'families': 0, 'branches': 7, 'dropped_coarse': 37, 'dropped_never': 15}
+[(0, 0, 0, 1, 1, 2, 1)] k=3 pairs=[(0, 0), (0, 1), (1, 1), (1, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 4, 'zero_dim': 3, 'pts': 22, 'torus_pts': 18, 'valid_pts': 2, 'families': 0, 'branches': 7, 'dropped_coarse': 40, 'dropped_never': 15}
+[(0, 0, 0, 1, 1, 2, 2)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (1, 1), (1, 2), (2, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 4, 'zero_dim': 3, 'pts': 22, 'torus_pts': 18, 'valid_pts': 2, 'families': 0, 'branches': 7, 'dropped_coarse': 45, 'dropped_never': 15}
+[(0, 0, 0, 1, 2, 1, 2)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (1, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 4, 'zero_dim': 3, 'pts': 22, 'torus_pts': 18, 'valid_pts': 2, 'families': 0, 'branches': 7, 'dropped_coarse': 47, 'dropped_never': 16}
+[(0, 0, 0, 1, 2, 2, 1)] k=3 pairs=[(0, 0), (0, 1), (1, 2), (2, 2)] primes kept=1 dims=[1]
+  prime dim=1 classes=['S0', 'S1', 'S2', 'T00', 'T01', 'T12', 'T22'] path=[]
+   done Xs  total Xs  stats {'primes': 10, 'zero_dim': 8, 'pts': 72, 'torus_pts': 50, 'valid_pts': 2, 'families': 0, 'branches': 14, 'dropped_coarse': 56, 'dropped_never': 21}
+[(0, 0, 1, 0, 0, 1, 2)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (1, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 10, 'zero_dim': 8, 'pts': 72, 'torus_pts': 50, 'valid_pts': 2, 'families': 0, 'branches': 14, 'dropped_coarse': 58, 'dropped_never': 21}
+[(0, 0, 1, 0, 0, 2, 2)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (2, 2)] primes kept=1 dims=[1]
+  prime dim=1 classes=['S0', 'S1', 'S2', 'T00', 'T01', 'T02', 'T22'] path=[]
+   done Xs  total Xs  stats {'primes': 15, 'zero_dim': 12, 'pts': 104, 'torus_pts': 70, 'valid_pts': 2, 'families': 0, 'branches': 21, 'dropped_coarse': 69, 'dropped_never': 25}
+[(0, 0, 1, 0, 1, 0, 2)] k=3 pairs=[(0, 0), (0, 1), (0, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 15, 'zero_dim': 12, 'pts': 104, 'torus_pts': 70, 'valid_pts': 2, 'families': 0, 'branches': 21, 'dropped_coarse': 71, 'dropped_never': 25}
+[(0, 0, 1, 0, 1, 1, 2)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (1, 1), (1, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 15, 'zero_dim': 12, 'pts': 104, 'torus_pts': 70, 'valid_pts': 2, 'families': 0, 'branches': 21, 'dropped_coarse': 72, 'dropped_never': 26}
+[(0, 0, 1, 0, 1, 2, 1)] k=3 pairs=[(0, 0), (0, 1), (1, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 15, 'zero_dim': 12, 'pts': 104, 'torus_pts': 70, 'valid_pts': 2, 'families': 0, 'branches': 21, 'dropped_coarse': 73, 'dropped_never': 26}
+[(0, 0, 1, 0, 1, 2, 2)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (1, 2), (2, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 15, 'zero_dim': 12, 'pts': 104, 'torus_pts': 70, 'valid_pts': 2, 'families': 0, 'branches': 21, 'dropped_coarse': 76, 'dropped_never': 27}
+[(0, 0, 1, 0, 2, 0, 1)] k=3 pairs=[(0, 0), (0, 1), (0, 2)] primes kept=1 dims=[1]
+  prime dim=1 classes=['S0', 'S1', 'S2', 'T00', 'T01', 'T02'] path=[]
+    point lab=(0, 0, 1, 0, 2, 0, 1) path=['S2=T00'] beta/pi=[0.15404929536438355, 0.06604792059647412, 0.25170697734951764] distinct14=5
+   done Xs  total Xs  stats {'primes': 21, 'zero_dim': 17, 'pts': 136, 'torus_pts': 98, 'valid_pts': 3, 'families': 0, 'branches': 28, 'dropped_coarse': 77, 'dropped_never': 31}
+[(0, 0, 1, 0, 2, 1, 1)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (1, 1), (1, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 21, 'zero_dim': 17, 'pts': 136, 'torus_pts': 98, 'valid_pts': 3, 'families': 0, 'branches': 28, 'dropped_coarse': 79, 'dropped_never': 32}
+[(0, 0, 1, 0, 2, 1, 2)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (1, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 21, 'zero_dim': 17, 'pts': 136, 'torus_pts': 98, 'valid_pts': 3, 'families': 0, 'branches': 28, 'dropped_coarse': 81, 'dropped_never': 32}
+[(0, 0, 1, 0, 2, 2, 1)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (1, 2), (2, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 21, 'zero_dim': 17, 'pts': 136, 'torus_pts': 98, 'valid_pts': 3, 'families': 0, 'branches': 28, 'dropped_coarse': 83, 'dropped_never': 32}
+[(0, 0, 1, 1, 0, 2, 1)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (1, 1), (1, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 21, 'zero_dim': 17, 'pts': 136, 'torus_pts': 98, 'valid_pts': 3, 'families': 0, 'branches': 28, 'dropped_coarse': 86, 'dropped_never': 32}
+[(0, 0, 1, 1, 0, 2, 2)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (1, 1), (2, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 21, 'zero_dim': 17, 'pts': 136, 'torus_pts': 98, 'valid_pts': 3, 'families': 0, 'branches': 28, 'dropped_coarse': 90, 'dropped_never': 32}
+[(0, 0, 1, 2, 0, 1, 2)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (1, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 21, 'zero_dim': 17, 'pts': 136, 'torus_pts': 98, 'valid_pts': 3, 'families': 0, 'branches': 28, 'dropped_coarse': 92, 'dropped_never': 32}
+[(0, 0, 1, 2, 0, 2, 1)] k=3 pairs=[(0, 0), (0, 1), (0, 2), (1, 2)] primes kept=1 dims=[1]
+  prime dim=1 classes=['S0', 'S1', 'S2', 'T00', 'T01', 'T02', 'T12'] path=[]
+    point lab=(0, 0, 1, 2, 0, 2, 1) path=['S0=T00'] beta/pi=[0.2, 0.08792940207215419, 0.11207059792784582] distinct14=6
+   done Xs  total Xs  stats {'primes': 29, 'zero_dim': 24, 'pts': 192, 'torus_pts': 132, 'valid_pts': 4, 'families': 0, 'branches': 35, 'dropped_coarse': 97, 'dropped_never': 37}
+[(0, 0, 1, 2, 1, 2, 1)] k=3 pairs=[(0, 0), (0, 1), (1, 2)] primes kept=1 dims=[1]
+  prime dim=1 classes=['S0', 'S1', 'S2', 'T00', 'T01', 'T12'] path=[]
+    point lab=(0, 0, 1, 2, 1, 2, 1) path=['S0=T00'] beta/pi=[0.2, 0.12934849934816955, 0.1059772509777457] distinct14=5
+    point lab=(0, 0, 1, 2, 1, 2, 1) path=['S0=T01'] beta/pi=[0.23704884841564855, 0.12262324585275687, 0.07901628280521618] distinct14=5
+    point lab=(0, 0, 1, 2, 1, 2, 1) path=['S1=T00'] beta/pi=[0.25926625216031407, 0.11925110361411574, 0.0618570924185123] distinct14=5
+   done Xs  total Xs  stats {'primes': 36, 'zero_dim': 30, 'pts': 248, 'torus_pts': 168, 'valid_pts': 7, 'families': 0, 'branches': 42, 'dropped_coarse': 101, 'dropped_never': 39}
+[(0, 1, 0, 1, 0, 1, 2)] k=3 pairs=[(0, 1), (0, 2), (1, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 36, 'zero_dim': 30, 'pts': 248, 'torus_pts': 168, 'valid_pts': 7, 'families': 0, 'branches': 42, 'dropped_coarse': 102, 'dropped_never': 39}
+[(0, 1, 0, 1, 2, 0, 2)] k=3 pairs=[(0, 1), (0, 2), (1, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 36, 'zero_dim': 30, 'pts': 248, 'torus_pts': 168, 'valid_pts': 7, 'families': 0, 'branches': 42, 'dropped_coarse': 105, 'dropped_never': 39}
+[(0, 1, 0, 2, 0, 1, 2)] k=3 pairs=[(0, 1), (0, 2), (1, 2)] primes kept=0 dims=[]
+   done Xs  total Xs  stats {'primes': 36, 'zero_dim': 30, 'pts': 248, 'torus_pts': 168, 'valid_pts': 7, 'families': 0, 'branches': 42, 'dropped_coarse': 106, 'dropped_never': 39}
+SUMMARY {'primes': 36, 'zero_dim': 30, 'pts': 248, 'torus_pts': 168, 'valid_pts': 7, 'families': 0, 'branches': 42, 'dropped_coarse': 106, 'dropped_never': 39}
+FAMILIES []
+FOUND (<=4 values):
+   {"lab": [0, 0, 0, 0, 0, 0, 0], "path": [], "u": ["0.9009688679024191? + 0.4338837391175581?*I"], "beta_over_pi": [0.14285714285714285], "nvals": 2, "vals": [0.19806226419516176, 0.6431041321077906], "u_minpolys": ["x^6 - x^5 + x^4 - x^3 + x^2 - x + 1"], "geom_ok": true, "geom": {"closure": true, "all_triples_ccw": true, "star_unit": true, "others_lt_1": true}}

@@ -1,0 +1,19 @@
+the 4 known 9-point sets fall into 4 similarity classes:
+    T1
+    T2
+    C
+    R9
+survivor 0: colours 4, class sizes (9, 9, 9, 9), ideal equal to Sage's recomputation, 3 complex solutions
+    REALISED: values ['0.1206147584281833?', '0.4260220477604619?', '0.7733184030943225?', '1'], multiplicities by increasing distance (9, 9, 9, 9) -> class of R9
+    REALISED: values ['0.1206147584281833?', '0.4260220477604619?', '0.7733184030943225?', '1'], multiplicities by increasing distance (9, 9, 9, 9) -> class of R9
+    REALISED: values ['0.1206147584281833?', '0.4260220477604619?', '0.7733184030943225?', '1'], multiplicities by increasing distance (9, 9, 9, 9) -> class of R9
+survivor 1: colours 4, class sizes (4, 7, 9, 16), ideal equal to Sage's recomputation, 1 complex solutions
+    REALISED: values ['1/7', '3/7', '4/7', '1'], multiplicities by increasing distance (16, 9, 7, 4) -> class of T1
+survivor 2: colours 4, class sizes (6, 6, 6, 18), ideal equal to Sage's recomputation, 2 complex solutions
+    REALISED: values ['0.07179676972449083?', '0.2679491924311227?', '0.535898384862246?', '1'], multiplicities by increasing distance (6, 18, 6, 6) -> class of C
+    REALISED: values ['0.07179676972449083?', '0.2679491924311227?', '0.535898384862246?', '1'], multiplicities by increasing distance (6, 18, 6, 6) -> class of C
+survivor 3: colours 4, class sizes (6, 6, 9, 15), ideal equal to Sage's recomputation, 1 complex solutions
+    REALISED: values ['1/7', '3/7', '4/7', '1'], multiplicities by increasing distance (15, 9, 6, 6) -> class of T2
+TOTAL survivors 4, complex solutions 7, planar realisations 7, distinct similarity classes 4
+realisations not similar to a base: 0; base classes realised: 4 of 4
+E9(4) CLASSIFICATION MATCHES THE 4 KNOWN SETS (4 CLASSES); time X

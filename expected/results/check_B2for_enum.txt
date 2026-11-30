@@ -1,0 +1,2 @@
+colourings 645755 orbits 54684
+f1_reps.json orbits 54684 distinct 54684 same orbit set

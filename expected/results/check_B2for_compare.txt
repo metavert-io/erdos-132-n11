@@ -1,0 +1,10 @@
+for: survivors 547 allsurv.json 547 same keep 98
+for survivor dims Counter({0: 488, 1: 50, 2: 9})
+coverage: rows 54684 unique ids 54684 missing 0 duplicates 0 out of range 0
+mine: decided 54684 of 54684 missing 0
+mine stages (1=minors,2=values,3=triangles,0=kept): {1: 43409, 2: 10443, 0: 547, 3: 285}
+mine kept dims Counter({0: 509, 1: 36, 2: 2})
+kept by me, pruned by for: 0 []
+pruned by me, kept by for: 0
+kept by both: 547 dim mismatches 0 []
+for keep-set (98) all kept by me: True

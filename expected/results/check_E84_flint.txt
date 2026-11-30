@@ -1,0 +1,5 @@
+level 6: 67685 colourings; 67574 rejected by the Singular-based tests, 67574 of them confirmed by FLINT (nonzero constant in the ideal); survivors with a constant: 0
+level 7: 37 colourings; 1 rejected by the Singular-based tests, 1 of them confirmed by FLINT (nonzero constant in the ideal); survivors with a constant: 0
+level 8: 14 colourings; 0 rejected by the Singular-based tests, 0 of them confirmed by FLINT (nonzero constant in the ideal); survivors with a constant: 0
+level 9: 4 colourings; 0 rejected by the Singular-based tests, 0 of them confirmed by FLINT (nonzero constant in the ideal); survivors with a constant: 0
+FLINT CONFIRMS EVERY REJECTION: True

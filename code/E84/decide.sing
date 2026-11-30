@@ -1,0 +1,63 @@
+// Necessary condition for a planar realisation of an edge colouring c of K_n (colours 0..3, pairs in
+// colex order (0,1),(0,2),(1,2),(0,3),...; c[k] is the colour of the k-th pair, 1-based intvec).
+// Colour a stands for the squared distance s_a = var(a+1); distinct colours have distinct values and
+// every value is > 0.  Scale so that the colour of the pair (0,1) has value 1.
+// Point 0 at the origin; Gram matrix of points 1..n-1:
+//   G[p,q] = (d(0,p) + d(0,q) - d(p,q))/2,  G[p,p] = d(0,p).
+// A planar configuration has rank G <= 2, so every 3x3 minor of G vanishes.  Saturate by every used
+// value s_a and s_a - 1 (a != colour of (0,1)) and by every difference s_a - s_b of used values.
+// Output per colouring:  "<id> P0" (minors alone give <1>), "<id> P1" (<1> after a saturation), or
+// "<id> S <dim> | <generators>" (survivor; dim = dimension in the used, non-normalised values).
+LIB "elim.lib";   // sat(I, f) returns the ideal I : f^infinity (Singular 4.3 and later; tested 4.4.1)
+ring r = 0,(s0,s1,s2,s3),dp;
+option(redSB);
+
+proc pid(int i, int j)
+{
+  int t;
+  if (i > j) { t = i; i = j; j = t; }
+  return((j * (j - 1)) div 2 + i + 1);
+}
+
+proc dv(intvec c, int i, int j)
+{
+  int lab = c[pid(i, j)];
+  if (lab == c[1]) { return(poly(1)); }
+  return(var(lab + 1));
+}
+
+proc decide(int id, int n, intvec c)
+{
+  int m = (n * (n - 1)) div 2;
+  if (size(c) != m) { ERROR("wrong length"); }
+  intvec used = 0,0,0,0;
+  int k, i, j, p, q, nv;
+  for (k = 1; k <= m; k++) { used[c[k] + 1] = 1; }
+  matrix G[n - 1][n - 1];
+  for (p = 1; p <= n - 1; p++) {
+    for (q = 1; q <= n - 1; q++) {
+      if (p == q) { G[p, q] = dv(c, 0, p); }
+      else { G[p, q] = (dv(c, 0, p) + dv(c, 0, q) - dv(c, p, q)) / 2; }
+    }
+  }
+  ideal I = std(minor(G, 3));
+  if (dim(I) == -1) { print(string(id) + " P0"); return(); }
+  int c01 = c[1];
+  ideal V;
+  nv = 0;
+  for (i = 0; i < 4; i++) {
+    if (used[i + 1] == 1 && i != c01) {
+      nv++; V[nv] = var(i + 1);
+      nv++; V[nv] = var(i + 1) - 1;
+      for (j = i + 1; j < 4; j++) {
+        if (used[j + 1] == 1 && j != c01) { nv++; V[nv] = var(i + 1) - var(j + 1); }
+      }
+    }
+  }
+  for (k = 1; k <= nv; k++) {
+    I = std(sat(I, V[k]));
+    if (dim(I) == -1) { print(string(id) + " P1"); return(); }
+  }
+  int nu = used[1] + used[2] + used[3] + used[4];
+  print(string(id) + " S " + string(dim(I) - (4 - (nu - 1))) + " | " + string(I));
+}

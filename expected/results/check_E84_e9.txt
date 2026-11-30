@@ -1,0 +1,1 @@
+level 9: 14 survivors of level 8; extensions passing the 6-point test 14, the deletion test 14; 4 orbits; 4 survive the Cayley-Menger test; time X

@@ -1,0 +1,4 @@
+Burnside: orbits of 4-colourings of K_6 under S_6 x S_4 = 67685
+orbits found by the scan: 67685  every one of the 4^15 codes covered: True
+scan count equals Burnside count: True
+time X

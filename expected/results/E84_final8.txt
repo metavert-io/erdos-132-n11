@@ -1,0 +1,55 @@
+the 39 known 8-point sets fall into 15 similarity classes:
+    R8
+    R7+
+    Sq4
+    T1-0
+    T1-1 T1-3
+    T1-2
+    T1-4 T1-6 T2-4 T2-6 T2-8
+    T1-5
+    T1-7 T1-8
+    T2-0 T2-1 T2-2
+    T2-3 T2-5 T2-7
+    C-0 C-1 C-2
+    C-3 C-4 C-5
+    C-6 C-7 C-8
+    R9-0 R9-1 R9-2 R9-3 R9-4 R9-5 R9-6 R9-7 R9-8
+survivor 0: colours 4, class sizes (4, 8, 8, 8), ideal equal to Sage's recomputation, 2 complex solutions
+    REALISED: values ['0.1464466094067263?', '1/2', '0.8535533905932738?', '1'], multiplicities by increasing distance (8, 8, 8, 4) -> class of R8
+    REALISED: values ['0.1464466094067263?', '1/2', '0.8535533905932738?', '1'], multiplicities by increasing distance (8, 8, 8, 4) -> class of R8
+survivor 1: colours 4, class sizes (7, 7, 7, 7), ideal equal to Sage's recomputation, 3 complex solutions
+    REALISED: values ['0.1206147584281833?', '0.4260220477604619?', '0.7733184030943225?', '1'], multiplicities by increasing distance (7, 7, 7, 7) -> class of R9-0 R9-1 R9-2 R9-3 R9-4 R9-5 R9-6 R9-7 R9-8
+    REALISED: values ['0.1206147584281833?', '0.4260220477604619?', '0.7733184030943225?', '1'], multiplicities by increasing distance (7, 7, 7, 7) -> class of R9-0 R9-1 R9-2 R9-3 R9-4 R9-5 R9-6 R9-7 R9-8
+    REALISED: values ['0.1206147584281833?', '0.4260220477604619?', '0.7733184030943225?', '1'], multiplicities by increasing distance (7, 7, 7, 7) -> class of R9-0 R9-1 R9-2 R9-3 R9-4 R9-5 R9-6 R9-7 R9-8
+survivor 2: colours 4, class sizes (7, 7, 7, 7), ideal equal to Sage's recomputation, 3 complex solutions
+    REALISED: values ['0.1980622641951618?', '0.2630237709004218?', '0.643104132107791?', '1'], multiplicities by increasing distance (7, 7, 7, 7) -> class of R7+
+    REALISED: values ['0.1980622641951618?', '0.2630237709004218?', '0.643104132107791?', '1'], multiplicities by increasing distance (7, 7, 7, 7) -> class of R7+
+    REALISED: values ['0.1980622641951618?', '0.2630237709004218?', '0.643104132107791?', '1'], multiplicities by increasing distance (7, 7, 7, 7) -> class of R7+
+survivor 3: colours 4, class sizes (2, 2, 12, 12), ideal equal to Sage's recomputation, 2 complex solutions
+    REALISED: values ['0.1339745962155614?', '0.2679491924311227?', '1/2', '1'], multiplicities by increasing distance (12, 2, 12, 2) -> class of Sq4
+    REALISED: values ['0.1339745962155614?', '0.2679491924311227?', '1/2', '1'], multiplicities by increasing distance (12, 2, 12, 2) -> class of Sq4
+survivor 4: colours 4, class sizes (2, 6, 7, 13), ideal equal to Sage's recomputation, 1 complex solutions
+    REALISED: values ['1/7', '3/7', '4/7', '1'], multiplicities by increasing distance (13, 7, 6, 2) -> class of T1-5
+survivor 5: colours 4, class sizes (4, 6, 7, 11), ideal equal to Sage's recomputation, 1 complex solutions
+    REALISED: values ['1/7', '3/7', '4/7', '1'], multiplicities by increasing distance (11, 7, 6, 4) -> class of T1-2
+survivor 6: colours 4, class sizes (4, 5, 7, 12), ideal equal to Sage's recomputation, 1 complex solutions
+    REALISED: values ['1/7', '3/7', '4/7', '1'], multiplicities by increasing distance (12, 7, 5, 4) -> class of T1-1 T1-3
+survivor 7: colours 4, class sizes (4, 7, 7, 10), ideal equal to Sage's recomputation, 1 complex solutions
+    REALISED: values ['1/7', '3/7', '4/7', '1'], multiplicities by increasing distance (10, 7, 7, 4) -> class of T1-0
+survivor 8: colours 4, class sizes (3, 5, 6, 14), ideal equal to Sage's recomputation, 2 complex solutions
+    REALISED: values ['0.07179676972449083?', '0.2679491924311227?', '0.535898384862246?', '1'], multiplicities by increasing distance (3, 14, 5, 6) -> class of C-0 C-1 C-2
+    REALISED: values ['0.07179676972449083?', '0.2679491924311227?', '0.535898384862246?', '1'], multiplicities by increasing distance (6, 14, 5, 3) -> class of C-6 C-7 C-8
+survivor 9: colours 4, class sizes (5, 6, 7, 10), ideal equal to Sage's recomputation, 1 complex solutions
+    REALISED: values ['1/7', '3/7', '4/7', '1'], multiplicities by increasing distance (10, 7, 5, 6) -> class of T2-0 T2-1 T2-2
+survivor 10: colours 4, class sizes (4, 5, 5, 14), ideal equal to Sage's recomputation, 2 complex solutions
+    REALISED: values ['0.07179676972449083?', '0.2679491924311227?', '0.535898384862246?', '1'], multiplicities by increasing distance (5, 14, 4, 5) -> class of C-3 C-4 C-5
+    REALISED: values ['0.07179676972449083?', '0.2679491924311227?', '0.535898384862246?', '1'], multiplicities by increasing distance (5, 14, 4, 5) -> class of C-3 C-4 C-5
+survivor 11: colours 4, class sizes (4, 5, 7, 12), ideal equal to Sage's recomputation, 1 complex solutions
+    REALISED: values ['1/7', '3/7', '4/7', '1'], multiplicities by increasing distance (12, 7, 4, 5) -> class of T2-3 T2-5 T2-7
+survivor 12: colours 4, class sizes (2, 5, 7, 14), ideal equal to Sage's recomputation, 1 complex solutions
+    REALISED: values ['1/7', '3/7', '4/7', '1'], multiplicities by increasing distance (14, 7, 5, 2) -> class of T1-7 T1-8
+survivor 13: colours 4, class sizes (3, 5, 7, 13), ideal equal to Sage's recomputation, 1 complex solutions
+    REALISED: values ['1/7', '3/7', '4/7', '1'], multiplicities by increasing distance (13, 7, 5, 3) -> class of T1-4 T1-6 T2-4 T2-6 T2-8
+TOTAL survivors 14, complex solutions 22, planar realisations 22, distinct similarity classes 15
+realisations not similar to a base: 0; base classes realised: 15 of 15
+E8(4) CLASSIFICATION MATCHES THE 39 KNOWN SETS (15 CLASSES); time X

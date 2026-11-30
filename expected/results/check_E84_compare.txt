@@ -1,0 +1,7 @@
+level 6 orbits: scan 67685, augmentation 67685, identical: True
+level 6 survivors: first 111, second 111, identical: True
+level 7 survivors: first 36, second 36, identical: True
+level 8 survivors: first 14, second 14, identical: True
+level 9 survivors: first 4, second 4, identical: True
+level 10 survivors: first 0, second 0, identical: True
+IMPLEMENTATIONS AGREE: True

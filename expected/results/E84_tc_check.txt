@@ -1,0 +1,2 @@
+two-circle rejections: 14012; also rejected by the Groebner test: 14012 (minors 12258, after saturation 1754); Groebner survivors among them: 0
+TWO-CIRCLE RULE REDUNDANT: True

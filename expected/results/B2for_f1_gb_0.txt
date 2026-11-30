@@ -1,0 +1,1 @@
+part 0 {'total': 27342, 'cm_alone': 21680, 'sat_vals': 5265, 'sat_tri': 134, 'surv': 263} time X

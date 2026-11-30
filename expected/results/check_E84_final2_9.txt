@@ -1,0 +1,7 @@
+4 known 9-point sets, 4 similarity classes
+survivor 000001010201201021100100223310203231: 1 solutions -> ['T1']
+survivor 000001010201201100223120303120113303: 1 solutions -> ['T2']
+survivor 000011012021010302021303200032003003: 2 solutions -> ['C', 'C']
+survivor 000123132221310231013312032032130021: 3 solutions -> ['R9', 'R9', 'R9']
+survivors 4, solutions 7, realisations 7, similarity classes 4, unknown 0, known classes covered 4 of 4
+SECOND IMPLEMENTATION: E9(4) AGREES WITH THE KNOWN LIST; time X

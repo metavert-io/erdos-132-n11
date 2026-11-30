@@ -1,0 +1,1 @@
+part 0 {'total': 13, 'cm_alone': 3, 'sat_vals': 3, 'sat_tri': 0, 'surv': 7, 'posdim': 0, 'zd_real': 7, 'zd_none': 0} time X
